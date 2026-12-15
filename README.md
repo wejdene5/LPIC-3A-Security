@@ -42,7 +42,10 @@ Obtenir un serveur Linux dont les accès sont contrôlés, les événements surv
 
 ## 5. Présentation du projet
 
-La présentation complète est disponible dans les deux formats :
+La présentation complète du projet est disponible dans les deux formats :
+
+- 📄 [Consulter la présentation (PDF)](projet_LPIC.pdf)
+- 📊 [Télécharger la présentation (PowerPoint)](projet_LPIC.pptx)
 
 - PDF : `Presentation-LPIC-Security.pdf`
 - PowerPoint : `Presentation-LPIC-Security.pptx`
